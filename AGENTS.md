@@ -23,6 +23,8 @@
   project's purpose when readers need it to understand the benefit. Use familiar language and retain
   technical terms only when they explain what failed or changed. Omit implementation and validation
   details that readers can find in the linked sources.
+- Keep each description to 1–2 sentences, about 35 words at most. The Status column already says
+  who reported, fixed or merged, so spend the words on the problem and what changed for users.
 - Vary openings to suit the evidence: lead with a failure users encountered, its trigger, the
   investigation, or the contribution. Avoid repeating the same lead-in across nearby entries.
 - Ground impact in linked evidence. Explain the practical benefit of version or dependency changes
