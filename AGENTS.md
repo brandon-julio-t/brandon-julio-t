@@ -2,7 +2,10 @@
 
 ## Contributions
 
-- Keep the Open Source Highlights table in reverse chronological order, newest first.
+- Keep the Open Source Highlights table in reverse chronological order, newest first, and update the
+  contribution and project counts in the line above it whenever rows change.
+- Keep the section order: What I Ship (short), Experience, then Open Source Highlights, so visitors
+  reach the highlights after a quick read.
 - Include completed contributions only. Omit open proposals until the work merges or ships; reports
   and proposed fixes resolved by upstream work may be credited with accurate attribution.
 - Verify completion from current upstream evidence before drafting an entry. An open, parked, draft,

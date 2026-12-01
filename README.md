@@ -21,28 +21,35 @@
 
 ## 🚢 What I Ship
 
-I lead and build software for messy real-world workflows: ERP platforms, financial operations,
-inventory systems, AI-assisted operations, internal tools, and customer-facing portals. I care about
-fast iteration, clean product behavior, data correctness, and production systems that stay
-understandable after they scale.
+I lead architecture, AI systems and production operations for Farmio's B2B food-supply platform in
+Singapore and Hong Kong.
 
-- 🏗️ Core builder of Farmio's product stack across ERP, backend services, portals, workers,
-  deployment, and operational tooling.
-- 🧾 Design correctness-first database flows, including `SERIALIZABLE` transaction isolation for
-  money, inventory, reconciliation, and other high-integrity workflows.
-- 🤖 Led AI product work including an analytics assistant and Chat Order AI Agent, with reported
-  productivity gains of 70% for analytics work and 60% for customer service workflows.
-- 🔭 Own production hardening across health checks, observability, OpenTelemetry tracing, deploy
-  scripts, and operator documentation.
-- 📄 Build business-critical document systems including invoice PDFs, credit-note workflows, font
-  rendering fixes, retry/timeout handling, and regression coverage.
-- 💸 Reduced AWS S3 storage by 48%, translating to roughly 50% cost savings.
-- 🌍 Contribute upstream fixes to tools I use, including deck.gl, OpenClaw, T3 Code, Effect, Convex,
-  PostHog, Pitchfork, Opencode, ghui, Motion Primitives, React docs, and Vague.
+- 🏭 **Operations platform:** ERP for orders, invoicing, payments, inventory and delivery, handling
+  48K+ orders from 1,500+ customer accounts between Nov 2025 and Aug 2026.
+- 🤖 **AI in production:** WhatsApp ordering and operations assistants across 150K+ model
+  generations, with approval and recovery safeguards on 20+ high-risk actions.
+- 🧾 **Correctness first:** `SERIALIZABLE` transactions for money and inventory, and 85K+ historical
+  invoices migrated and reconciled across 5 business systems.
+- 🌍 **Upstream:** when a tool I depend on breaks, I fix it at the source. See below.
+
+---
+
+## 💼 Experience
+
+| Role                                        | Company                                 | Period              |
+| ------------------------------------------- | --------------------------------------- | ------------------- |
+| Technical Lead, AI & Platform               | [Farmio](https://farmio.io)             | Nov 2025 - Present  |
+| Senior Software Engineer                    | [Farmio](https://farmio.io)             | May 2024 - Oct 2025 |
+| Software Engineer                           | [Farmio](https://farmio.io)             | Jul 2023 - May 2024 |
+| Full-Stack Engineer, Research & Development | [BINUS University](https://binus.ac.id) | Aug 2021 - Aug 2023 |
+| Junior Laboratory Assistant                 | [BINUS University](https://binus.ac.id) | Sep 2020 - Aug 2021 |
 
 ---
 
 ## 🌍 Open Source Highlights
+
+58 contributions across 19 projects, including OpenClaw, T3 Code, Effect, Oxc, Dependabot,
+mise and PostHog. Newest first.
 
 | Project                                                                                                                                                                                                                                                          | Contribution                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | Status                                                                                                                                                                    |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -104,32 +111,6 @@ understandable after they scale.
 | <img src="assets/icons/motion-primitives.svg" width="20" height="20" alt="">&nbsp; [Motion Primitives #146](https://github.com/ibelick/motion-primitives/pull/146)                                                                                               | Installing Motion Primitives animations through shadcn left out a required package, forcing developers to add it themselves. Fixed the component registry so those components install with their dependency included.                                                                                                                                                                                                                                                                                            | ✅ Merged                                                                                                                                                                 |
 | <img src="assets/icons/shadcn.png" width="20" height="20" alt="">&nbsp; [shadcn/Tailwind v4 #5](https://github.com/shadcn/app-tailwind-v4/issues/5) + [#6](https://github.com/shadcn/app-tailwind-v4/pull/6)                                                     | After upgrading to Tailwind CSS v4, dialogs animated from the top-left corner instead of the center. Reported the regression, supplied proposed fixes and before/after videos, and discussed it with the maintainer; upstream later restored centered dialog animations.                                                                                                                                                                                                                                         | ✅ Reported & proposed fix; [resolved upstream](https://github.com/shadcn-ui/ui/blob/475abbbb209fb207636346be8604566a12ec4192/apps/v4/registry/new-york-v4/ui/dialog.tsx) |
 | <img src="assets/icons/react.png" width="20" height="20" alt="">&nbsp; [React (Indonesian) #472](https://github.com/reactjs/id.react.dev/pull/472)                                                                                                               | Contributed the first Indonesian translation of React's "Updating Objects in State" guide, including its examples and explanations. This gives Indonesian-speaking developers a way to learn the pattern in their own language.                                                                                                                                                                                                                                                                                  | ✅ Merged                                                                                                                                                                 |
-
----
-
-## 🧩 Product Work
-
-| Area                     | Work                                                                                                                                   |
-| ------------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
-| 🏭 Farmio ERP            | Technical ownership across order management, invoicing, payment reconciliation, inventory control, driver tasking, and route planning. |
-| 🤖 AI workflows          | Analytics assistant for business data exploration and Chat Order AI Agent for customer service operations.                             |
-| 🧾 Database correctness  | Serializable transaction boundaries for financial and inventory workflows where consistency matters more than theoretical throughput.  |
-| 💸 Cost optimization     | AWS S3 storage cleanup that cut stored data by 48%.                                                                                    |
-| ✨ UI engineering        | Animated components, dashboard surfaces, mobile-first workflows, and shadcn/Tailwind systems.                                          |
-| ⚙️ Engineering systems   | Deployment, health checks, observability, dependency maintenance, production docs, and technical standards.                            |
-| 🛠️ Open-source ecosystem | Practical upstream fixes across deck.gl, OpenClaw, Effect, PostHog, Opencode, Convex, and Motion Primitives.                           |
-
----
-
-## 💼 Experience
-
-| Role                                        | Company                                 | Period              |
-| ------------------------------------------- | --------------------------------------- | ------------------- |
-| Technical Lead, AI & Platform               | [Farmio](https://farmio.io)             | Nov 2025 - Present  |
-| Senior Software Engineer                    | [Farmio](https://farmio.io)             | May 2024 - Oct 2025 |
-| Software Engineer                           | [Farmio](https://farmio.io)             | Jul 2023 - May 2024 |
-| Full-Stack Engineer, Research & Development | [BINUS University](https://binus.ac.id) | Aug 2021 - Aug 2023 |
-| Junior Laboratory Assistant                 | [BINUS University](https://binus.ac.id) | Sep 2020 - Aug 2021 |
 
 ---
 
