@@ -123,13 +123,13 @@ understandable after they scale.
 
 ## 💼 Experience
 
-| Role                          | Company                                          | Period              |
-| ----------------------------- | ------------------------------------------------ | ------------------- |
-| Technical Lead, AI & Platform | [Farmio](https://farmio.io)                      | Nov 2025 - Present  |
-| Senior Software Engineer      | [Farmio](https://farmio.io)                      | May 2024 - Oct 2025 |
-| Software Engineer             | [Farmio](https://farmio.io)                      | Jul 2023 - May 2024 |
-| Fullstack Engineer            | [BINUS University](https://binus.ac.id) R&D Team | 2020 - 2023         |
-| Teaching Assistant            | [BINUS University](https://binus.ac.id)          | 2020 - 2021         |
+| Role                                        | Company                                 | Period              |
+| ------------------------------------------- | --------------------------------------- | ------------------- |
+| Technical Lead, AI & Platform               | [Farmio](https://farmio.io)             | Nov 2025 - Present  |
+| Senior Software Engineer                    | [Farmio](https://farmio.io)             | May 2024 - Oct 2025 |
+| Software Engineer                           | [Farmio](https://farmio.io)             | Jul 2023 - May 2024 |
+| Full-Stack Engineer, Research & Development | [BINUS University](https://binus.ac.id) | Aug 2021 - Aug 2023 |
+| Junior Laboratory Assistant                 | [BINUS University](https://binus.ac.id) | Sep 2020 - Aug 2021 |
 
 ---
 

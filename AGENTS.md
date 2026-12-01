@@ -54,3 +54,13 @@
   and applicable
   [release workflow](https://github.com/Farmio-io/farmio-service/blob/master/GO_PROD.md). Use a
   local owner checkout when available.
+
+## Profile channels
+
+- Keep the title, roles and dates the same on this README, the website (`personal-website-v4`), the
+  CV (`curriculum-vitae`) and LinkedIn. The CV is the source of truth; LinkedIn may add detail.
+- Read and update LinkedIn with the saved session in AWS Secrets Manager
+  `farmio/personal/brandon-linkedin-session` (pass it to `agent-browser --state`). If LinkedIn asks
+  to sign in, use the logins in `farmio/personal/brandon-profiles`, feed them through
+  `agent-browser batch` on stdin, approve the app prompt with "Remember this device" ticked, then
+  save the new LinkedIn-only state back to the session secret.
