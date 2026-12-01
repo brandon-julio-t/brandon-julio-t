@@ -63,7 +63,8 @@
 - Keep the title, roles and dates the same on this README, the website (`personal-website-v4`), the
   CV (`curriculum-vitae`) and LinkedIn. The CV is the source of truth; LinkedIn may add detail.
 - Read and update LinkedIn with the saved session in AWS Secrets Manager
-  `farmio/personal/brandon-linkedin-session` (pass it to `agent-browser --state`). If LinkedIn asks
-  to sign in, use the logins in `farmio/personal/brandon-profiles`, feed them through
-  `agent-browser batch` on stdin, approve the app prompt with "Remember this device" ticked, then
-  save the new LinkedIn-only state back to the session secret.
+  `personal/brandon/linkedin-session` (pass it to `agent-browser --state`). If LinkedIn asks to sign
+  in, use the logins in `personal/brandon/logins`, feed them through `agent-browser batch` on stdin,
+  approve the app prompt with "Remember this device" ticked, then save the new LinkedIn-only state
+  back to the session secret. Only the devbox role can read these secrets; the personal fnox config
+  at `~/.config/fnox/brandon.toml` maps them.
