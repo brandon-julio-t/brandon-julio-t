@@ -3,11 +3,16 @@
 ## Contributions
 
 - Keep the Open Source Highlights table in reverse chronological order, newest first, and update the
-  contribution and project counts in the line above it whenever rows change.
+  contribution and project counts in the line above it whenever rows change. The contribution count
+  equals the table's rows; `scripts/check-contribution-count.sh` fails on a mismatch, so run it
+  before every push.
 - Keep the section order: What I Ship (short), Experience, then Open Source Highlights, so visitors
   reach the highlights after a quick read.
 - Include completed contributions only. Omit open proposals until the work merges or ships; reports
   and proposed fixes resolved by upstream work may be credited with accurate attribution.
+- Credit a report as fixed upstream only when the fix PR, its body or a review names or
+  cross-references the report, so the credit shows the report led to the fix. An upstream fix of the
+  same problem made independently earns no row; name it as excluded in the sweep report.
 - Verify completion from current upstream evidence before drafting an entry. An open, parked, draft,
   or approved PR alone is not a completed contribution; do not publish it with a proposed status.
 - Compare the proposed code and tests with what shipped. When upstream uses the same approach,
