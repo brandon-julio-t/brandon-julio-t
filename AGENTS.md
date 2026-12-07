@@ -10,10 +10,17 @@
   reach the highlights after a quick read.
 - Include completed contributions only. Omit open proposals until the work merges or ships; reports
   and proposed fixes resolved by upstream work may be credited with accurate attribution.
-- Credit each completed report by how upstream fixed it. When the fix PR, its body or a review names
-  or cross-references the report, write "Fixed upstream". When upstream fixed the same problem
-  without linking the report, write "resolved upstream in" that fix, as the OpenCode #18488 row
-  does, and keep the description from implying the report led to the fix.
+- Every issue or discussion Brandon filed that upstream resolved earns a row, and so does every PR
+  of his whose code landed, whether GitHub shows it merged or it landed through a mirror, a
+  cherry-pick or a co-authored commit. A closed proposal whose problem upstream resolved earns credit
+  as a proposed fix. Leave out only reports he withdrew or upstream declined, duplicates of an
+  earlier report, reports nobody could reproduce and problems already fixed before he reported
+  them; name each in the sweep report. Brandon, 7 Dec 2026: "gh issue made by me, deserve credit, gh
+  pr obviously credit".
+- Label the credit by how upstream fixed it. When the fix PR, its body or a review names or
+  cross-references the report, write "Fixed upstream". When upstream fixed the same problem without
+  linking the report, write "resolved upstream in" that fix, as the OpenCode #18488 row does, and
+  keep the description from implying the report led to the fix.
 - Verify completion from current upstream evidence before drafting an entry. An open, parked, draft,
   or approved PR alone is not a completed contribution; do not publish it with a proposed status.
 - Compare the proposed code and tests with what shipped. When upstream uses the same approach,
