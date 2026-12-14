@@ -9,6 +9,7 @@
 
 <p>
   <a href="https://brandonjuliothenaro.my.id">Website</a> ·
+  <a href="https://www.brandonjuliothenaro.my.id/work">Case studies</a> ·
   <a href="https://www.linkedin.com/in/brandonjuliothenaro/">LinkedIn</a> ·
   <a href="https://twitter.com/brandon_julio_t">X / Twitter</a> ·
   <a href="https://www.instagram.com/brandon.julio.t/">Instagram</a> ·
