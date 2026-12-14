@@ -154,11 +154,13 @@ mise and PostHog. Newest first.
 
 ## 🛠️ Operating Range
 
-- 🎨 **Frontend:** React, Next.js, TypeScript, Tailwind CSS, shadcn/ui, motion-heavy interfaces
-- 🧱 **Backend:** Node.js, Express, PostgreSQL, Redis, Prisma, transaction isolation, API design,
-  background workflows
-- 🤖 **AI/LLM:** AI agents, chat apps, RAG patterns, OpenAI integrations, LLM analytics
-- ☁️ **Infra:** AWS, Docker, Vercel, CI/CD, cost optimization
+- 🎨 **Frontend:** React, Next.js, React Native (Expo), TypeScript, Tailwind CSS, shadcn/ui,
+  motion-heavy interfaces
+- 🧱 **Backend:** Effect, Bun, Node.js, Express, PostgreSQL, Convex, Drizzle, Prisma, Redis,
+  transaction isolation, API design, background workflows
+- 🤖 **AI/LLM:** AI agents, OpenClaw, MCP, Vercel AI SDK, OpenAI and Anthropic models, RAG patterns,
+  prompt caching, LLM analytics (PostHog)
+- ☁️ **Infra:** AWS, OpenTofu, Docker, Vercel, GitHub Actions, CI/CD, cost optimization
 - 🧪 **Other:** Python, Go, PHP, Solidity, Ethereum
 
 ---
