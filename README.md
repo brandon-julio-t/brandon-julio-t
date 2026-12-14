@@ -29,7 +29,7 @@ Singapore and Hong Kong.
   48K+ orders from 1,500+ customer accounts between Nov 2025 and Aug 2026.
 - 🤖 **AI in production:** WhatsApp ordering and operations assistants across 150K+ model
   generations, with approval and recovery safeguards on 20+ high-risk actions.
-- 🧾 **Correctness first:** `SERIALIZABLE` transactions for money and inventory, and 85K+ historical
+- 🧾 **Correctness first:** `SERIALIZABLE` transactions for money and inventory, and 90K+ historical
   invoices migrated and reconciled across 5 business systems.
 - 🌍 **Upstream:** when a tool I depend on breaks, I fix it at the source. See below.
 
