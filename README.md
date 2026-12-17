@@ -51,7 +51,7 @@ product, full-stack apps, AI, AWS infrastructure, CI/CD and production.
 
 ## 🌍 Open Source Highlights
 
-115 contributions across 27 projects, including OpenClaw, T3 Code, Effect, Oxc, Dependabot,
+100+ contributions across 25+ projects (50+ merged pull requests), including OpenClaw, T3 Code, Effect, Oxc, Dependabot,
 mise and PostHog. Newest first.
 
 | Project                                                                                                                                                                                                                                                                      | Contribution                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | Status                                                                                                                                                                    |
