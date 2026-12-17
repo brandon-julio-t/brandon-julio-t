@@ -4,7 +4,7 @@
 
 <p>
   <strong>Technical Lead, AI &amp; Platform at <a href="https://farmio.io">Farmio</a></strong><br>
-  Product-minded engineering lead focused on operational systems, AI workflows, data correctness, and polished web experiences.
+  I own engineering end to end, from product and AI to AWS infrastructure and production.
 </p>
 
 <p>
@@ -22,13 +22,15 @@
 
 ## 🚢 What I Ship
 
-I lead architecture, AI systems and production operations for Farmio's B2B food-supply platform in
-Singapore and Hong Kong.
+I own engineering end to end for Farmio's B2B food-supply platform in Singapore and Hong Kong:
+product, full-stack apps, AI, AWS infrastructure, CI/CD and production.
 
 - 🏭 **Operations platform:** ERP for orders, invoicing, payments, inventory and delivery, handling
   48K+ orders from 1,500+ customer accounts between Nov 2025 and Aug 2026.
 - 🤖 **AI in production:** a WhatsApp ordering assistant that creates 85% of customer orders in
   Singapore and Hong Kong, across 150K+ model generations.
+- ☁️ **Infrastructure and delivery:** AWS CI/CD with 2,600+ production releases, median
+  push-to-production time cut from 9 to 1.6 minutes, with rollback-safe deploys and monitoring.
 - 🧾 **Correctness first:** `SERIALIZABLE` transactions for money and inventory, and 90K+ historical
   invoices migrated and reconciled across 5 business systems.
 - 🌍 **Upstream:** when a tool I depend on breaks, I fix it at the source. See below.
