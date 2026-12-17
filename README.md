@@ -27,8 +27,8 @@ Singapore and Hong Kong.
 
 - 🏭 **Operations platform:** ERP for orders, invoicing, payments, inventory and delivery, handling
   48K+ orders from 1,500+ customer accounts between Nov 2025 and Aug 2026.
-- 🤖 **AI in production:** WhatsApp ordering and operations assistants across 150K+ model
-  generations, with approval and recovery safeguards on 20+ high-risk actions.
+- 🤖 **AI in production:** a WhatsApp ordering assistant that creates 85% of customer orders in
+  Singapore and Hong Kong, across 150K+ model generations.
 - 🧾 **Correctness first:** `SERIALIZABLE` transactions for money and inventory, and 90K+ historical
   invoices migrated and reconciled across 5 business systems.
 - 🌍 **Upstream:** when a tool I depend on breaks, I fix it at the source. See below.
