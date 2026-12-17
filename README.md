@@ -3,7 +3,7 @@
 # Brandon Julio Thenaro
 
 <p>
-  <strong>Technical Lead, AI &amp; Platform at <a href="https://farmio.io">Farmio</a></strong><br>
+  <strong>Staff Software Engineer, AI &amp; Platform at <a href="https://farmio.io">Farmio</a></strong><br>
   I own engineering end to end, from product and AI to AWS infrastructure and production.
 </p>
 
@@ -41,7 +41,7 @@ product, full-stack apps, AI, AWS infrastructure, CI/CD and production.
 
 | Role                                        | Company                                 | Period              |
 | ------------------------------------------- | --------------------------------------- | ------------------- |
-| Technical Lead, AI & Platform               | [Farmio](https://farmio.io)             | Nov 2025 - Present  |
+| Staff Software Engineer, AI & Platform      | [Farmio](https://farmio.io)             | Nov 2025 - Present  |
 | Senior Software Engineer                    | [Farmio](https://farmio.io)             | May 2024 - Oct 2025 |
 | Software Engineer                           | [Farmio](https://farmio.io)             | Jul 2023 - May 2024 |
 | Full-Stack Engineer, Research & Development | [BINUS University](https://binus.ac.id) | Aug 2021 - Aug 2023 |
