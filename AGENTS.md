@@ -4,8 +4,8 @@
 
 - Keep the Open Source Highlights table in reverse chronological order, newest first, and update the
   contribution and project counts in the line above it whenever rows change. The contribution count
-  equals the table's rows; `scripts/check-contribution-count.sh` fails on a mismatch, so run it
-  before every push.
+  equals the table's rows, or is a rounded floor such as `100+` that the rows meet;
+  `scripts/check-contribution-count.sh` fails otherwise, so run it before every push.
 - Keep the section order: What I Ship (short), Experience, then Open Source Highlights, so visitors
   reach the highlights after a quick read.
 - Include completed contributions only. Omit open proposals until the work merges or ships; reports
