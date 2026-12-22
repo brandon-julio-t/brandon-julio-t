@@ -17,6 +17,14 @@
   earlier report, reports nobody could reproduce and problems already fixed before he reported
   them; name each in the sweep report. Brandon, 7 Dec 2026: "gh issue made by me, deserve credit, gh
   pr obviously credit".
+- Decide credit from whose work landed, never from who opened or merged the PR or whom the squash
+  commit names. Work also earns a row when someone else's PR carries Brandon's commit, code or test,
+  names him as co-author, or thanks him for a report, reproduction or diagnosis, and when upstream
+  fixed what his evidence on another person's issue showed. Compare the merged code with his branch
+  before deciding: a squash merge can drop his name from code that is still his. A co-author line
+  alone earns nothing when he took no part in that PR, as when a squash lists everyone whose commits
+  came in from `main`. Brandon, 22 Dec 2026, after OpenClaw #230094 merged his unchanged commit and
+  was filed as "Brandon isn't credited": "please do not undersell me anymore".
 - Label the credit by how upstream fixed it. When the fix PR, its body or a review names or
   cross-references the report, write "Fixed upstream". When upstream fixed the same problem without
   linking the report, write "resolved upstream in" that fix, as the OpenCode #18488 row does, and
